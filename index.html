@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>पीएम सोलर योजना - Solar Subsidy 2025</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f2f6ff;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #004aad, #0099ff);
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: fadeInDown 1s ease;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 14px;
+      color: #dbe9ff;
+    }
+
+     
+
+    .hero-text {  
+      text-align: center;
+      text-shadow: 0 0 10px rgba(0,0,0,0.8);
+      animation: fadeInUp 1.5s ease;
+         
+    }
+
+    .hero-text h2 {
+      font-size: 28px;
+       
+      color: #ffeb3b;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-text p {
+      font-size: 18px; /* थोड़ा बड़ा किया */
+       
+      color: #fff;
+      font-weight: 700;
+      text-shadow:
+        2px 2px 4px rgba(0,0,0,0.9),
+        -2px -2px 4px rgba(0,0,0,0.9);
+    }
+
+    .hero-text p .highlight-subsidy {
+      color: #ffd700; /* सुनहरा रंग */
+      font-size: 20px;
+      font-weight: 900;
+      text-shadow: 0 0 10px #ffcc00;
+    }
+
+    /* Offer */
+    .offer {
+      background: white;
+      padding: 25px 15px;
+      text-align: center;
+      margin-top: 10px;
+      border-radius: 25px 25px 0 0;
+      animation: fadeIn 2s ease;
+    }
+
+    .offer h3 {
+      color: #ff6600;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .offer p {
+      font-size: 15px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      color: #e60000;
+      font-weight: 700;
+    }
+
+    /* Services */
+    .services {
+      background: linear-gradient(180deg, #eef5ff, #ffffff);
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #004aad;
+      margin-bottom: 15px;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .service-item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      font-size: 14px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+    }
+
+    .service-item:hover {
+      background: linear-gradient(135deg, #007bff, #00d4ff);
+      color: white;
+      transform: scale(1.03);
+    }
+
+    .service-item span {
+      font-size: 20px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* Enquiry Form */
+    .enquiry {
+      background: #004aad;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    .enquiry h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    input, textarea {
+      width: 90%;
+      max-width: 350px;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input:focus, textarea:focus {
+      box-shadow: 0 0 8px #00d4ff;
+    }
+
+    button {
+      background: #ff6600;
+      border: none;
+      padding: 10px 25px;
+      color: white;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff3300;
+    }
+
+    /* Contact Info */
+    .contact {
+      background: #002b66;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    .contact p {
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #128C7E;
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 999;
+      transition: 0.3s;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #001a3d;
+      color: #bcd4ff;
+      text-align: center;
+      padding: 10px;
+      font-size: 13px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {font-size: 20px;}
+      .hero-text h2 {font-size: 22px;}
+      .hero-text p {font-size: 16px;} /* मोबाइल पर थोड़ा छोटा */
+      .offer h3 {font-size: 18px;}
+      .service-item {font-size: 13px;}
+      button {font-size: 14px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>पीएम सरकारी सोलर योजना ☀️</h1>
+    <p>Go Solar • Save Energy • Save Money</p>
+  
+ </header>
+    <!--img src="solar-bg.jpg" alt="Solar Panels" /-->
+    <div class="hero-text"> 
+      <h2>Get Solar Subsidy 2025</h2>
+      <p>सरकार दे रही है <span class="highlight-subsidy">₹1,08,000 तक की सब्सिडी ⚡</span></p>
+    </div>
+  
+
+  <!-- OFFER -->
+  <section class="offer">
+    <h3>“Go Solar, Go Zero Bill!”</h3>
+    <p>अब बिजली बिल से पाएं <span class="highlight">आज़ादी</span> —  
+      सोलर लगवाइए और मुफ्त बिजली पाइए 🔋</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h2>हमारी सेवाएं</h2>
+    <div class="service-grid">
+      <div class="service-item"><span>💰</span> Govt. Subsidy & Discount</div>
+      <div class="service-item"><span>⚡</span> Fast Installation</div>
+      <div class="service-item"><span>🔋</span> Battery & Inverter Setup</div>
+      <div class="service-item"><span>🌞</span> Long-Term Solar Solution</div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY FORM -->
+  <section class="enquiry">
+    <h2>फ्री सब्सिडी चेक करें 🔍</h2>
+    <form>
+      <input type="text" placeholder="आपका नाम" required />
+      <input type="tel" placeholder="मोबाइल नंबर" required />
+      <textarea rows="3" placeholder="आपका पता"></textarea>
+      <button type="submit">सबमिट करें</button>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <p><b>SHAHNAWAZ KHAN</b></p>
+    <p>📞 9528151516</p>
+    <p>📍 RM ALFA, Mohalla Ziledaran, Shahabad (Rampur)</p>
+    <a href="tel:9528151516" class="btn">📞 कॉल करें</a>
+  </section>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/919536938738" target="_blank" class="whatsapp">💬</a>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 PM Solar Yojana | Designed for Mobile Landing
+  </footer>
+
+</body>
+</html>
